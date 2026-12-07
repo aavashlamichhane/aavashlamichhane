@@ -1,6 +1,6 @@
 {
   "username": "aavashlamichhane",
-  "updated": "2026-12-05",
+  "updated": "2026-12-07",
   "coverage": "public-and-private",
   "repositoryBasis": "Owned and recently contributed-to non-fork repositories accessible to the credential; team contributions include commits and pull requests.",
   "followers": 15,
@@ -9,10 +9,10 @@
   "privateRepositories": 33,
   "contributions": {
     "coverage": "public-and-private",
-    "total": 2245,
+    "total": 2220,
     "commits": 314,
-    "from": "2025-11-29",
-    "to": "2026-12-05"
+    "from": "2025-12-06",
+    "to": "2026-12-07"
   },
   "languages": {
     "TypeScript": 16,
@@ -23,41 +23,6 @@
     "HTML": 5
   },
   "calendar": [
-    {
-      "date": "2025-11-30",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-01",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-02",
-      "count": 5,
-      "level": 1
-    },
-    {
-      "date": "2025-12-03",
-      "count": 3,
-      "level": 1
-    },
-    {
-      "date": "2025-12-04",
-      "count": 11,
-      "level": 1
-    },
-    {
-      "date": "2025-12-05",
-      "count": 9,
-      "level": 1
-    },
-    {
-      "date": "2025-12-06",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-07",
       "count": 0,
@@ -1875,6 +1840,16 @@
     },
     {
       "date": "2026-12-05",
+      "count": 3,
+      "level": 1
+    },
+    {
+      "date": "2026-12-06",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-07",
       "count": 0,
       "level": 0
     }
