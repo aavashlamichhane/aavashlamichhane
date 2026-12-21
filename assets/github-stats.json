@@ -1,6 +1,6 @@
 {
   "username": "aavashlamichhane",
-  "updated": "2026-12-19",
+  "updated": "2026-12-21",
   "coverage": "public-and-private",
   "repositoryBasis": "Owned and recently contributed-to non-fork repositories accessible to the credential; team contributions include commits and pull requests.",
   "followers": 15,
@@ -9,10 +9,10 @@
   "privateRepositories": 33,
   "contributions": {
     "coverage": "public-and-private",
-    "total": 2180,
-    "commits": 319,
-    "from": "2025-12-13",
-    "to": "2026-12-19"
+    "total": 2053,
+    "commits": 274,
+    "from": "2025-12-20",
+    "to": "2026-12-21"
   },
   "languages": {
     "TypeScript": 16,
@@ -24,41 +24,6 @@
   },
   "calendar": [
     {
-      "date": "2025-12-14",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-15",
-      "count": 11,
-      "level": 1
-    },
-    {
-      "date": "2025-12-16",
-      "count": 13,
-      "level": 2
-    },
-    {
-      "date": "2025-12-17",
-      "count": 13,
-      "level": 2
-    },
-    {
-      "date": "2025-12-18",
-      "count": 19,
-      "level": 2
-    },
-    {
-      "date": "2025-12-19",
-      "count": 25,
-      "level": 3
-    },
-    {
-      "date": "2025-12-20",
-      "count": 46,
-      "level": 4
-    },
-    {
       "date": "2025-12-21",
       "count": 14,
       "level": 2
@@ -66,7 +31,7 @@
     {
       "date": "2025-12-22",
       "count": 23,
-      "level": 2
+      "level": 3
     },
     {
       "date": "2025-12-23",
@@ -81,7 +46,7 @@
     {
       "date": "2025-12-25",
       "count": 23,
-      "level": 2
+      "level": 3
     },
     {
       "date": "2025-12-26",
@@ -206,12 +171,12 @@
     {
       "date": "2026-01-19",
       "count": 34,
-      "level": 3
+      "level": 4
     },
     {
       "date": "2026-01-20",
       "count": 23,
-      "level": 2
+      "level": 3
     },
     {
       "date": "2026-01-21",
@@ -461,7 +426,7 @@
     {
       "date": "2026-03-11",
       "count": 23,
-      "level": 2
+      "level": 3
     },
     {
       "date": "2026-03-12",
@@ -521,7 +486,7 @@
     {
       "date": "2026-03-23",
       "count": 23,
-      "level": 2
+      "level": 3
     },
     {
       "date": "2026-03-24",
@@ -576,7 +541,7 @@
     {
       "date": "2026-04-03",
       "count": 23,
-      "level": 2
+      "level": 3
     },
     {
       "date": "2026-04-04",
@@ -1021,7 +986,7 @@
     {
       "date": "2026-07-01",
       "count": 23,
-      "level": 2
+      "level": 3
     },
     {
       "date": "2026-07-02",
@@ -1875,6 +1840,16 @@
     },
     {
       "date": "2026-12-19",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-20",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-21",
       "count": 0,
       "level": 0
     }
